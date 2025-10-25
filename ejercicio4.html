@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 4</title>
+</head>
+<body>
+  <section>Primera sección</section>
+  <section>Segunda sección</section>
+  <section>Tercera sección</section>
+
+  <button onclick="cambiarFondo()">Cambiar fondo</button>
+
+  <script>
+    function cambiarFondo() {
+      const secciones = document.querySelectorAll("section");
+      secciones.forEach(sec => {
+        sec.style.background = "#ffc107";
+        sec.style.padding = "20px";
+        sec.style.margin = "10px";
+      });
+    }
+  </script>
+
+  <p><a href="index.html">⬅ Volver al menú</a></p>
+</body>
+</html>

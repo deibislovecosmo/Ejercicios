@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2</title>
+</head>
+<body>
+  <p class="nota">Este es el primer párrafo</p>
+  <p class="nota">Este es el segundo párrafo</p>
+  <p class="nota">Este es el tercer párrafo</p>
+  <button onclick="cambiarColor()">Cambiar color</button>
+
+  <script>
+    function cambiarColor() {
+      const notas = document.getElementsByClassName("nota");
+      for (let i = 0; i < notas.length; i++) {
+        notas[i].style.color = "blue";
+      }
+    }
+  </script>
+
+  <p><a href="index.html">⬅ Volver al menú</a></p>
+</body>
+</html>

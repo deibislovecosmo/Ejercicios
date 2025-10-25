@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 3</title>
+</head>
+<body>
+  <img src="https://i.pinimg.com/736x/2c/26/29/2c2629d468a3749fbf6de16cd85ea135.jpg" alt="Imagen de ejemplo" id="imagen">
+  <br>
+  <button onclick="mostrarOcultar()">Mostrar / Ocultar Imagen</button>
+
+  <script>
+    function mostrarOcultar() {
+      const img = document.querySelector("#imagen");
+      if (img.style.display === "none") {
+        img.style.display = "block";
+      } else {
+        img.style.display = "none";
+      }
+    }
+  </script>
+
+  <p><a href="index.html">⬅ Volver al menú</a></p>
+</body>
+</html>
